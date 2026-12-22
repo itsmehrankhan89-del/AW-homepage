@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AbundRX homepage</title>
+<link rel="stylesheet" href="./vendor/google-fonts/fonts.css">
+<script src="./vendor/open-from-disk.js" data-key="3ae45282-a50e-4349-9632-8514b4526cf0" data-page="Main.dc.html" onerror="if(location.protocol==='file:')document.addEventListener('DOMContentLoaded',function(){document.body.textContent='This page needs the files beside it. Extract the whole .zip file first, then open the page from the extracted folder.'})"></script>
+<script src="./vendor/react.js"></script>
+<script src="./vendor/react-dom.js"></script>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;600;700&amp;family=Red+Hat+Text:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0;background:#fff}
+a{color:#1F1533}a:hover{color:#7A3FC6}
+a.btn:hover{color:#fff;filter:brightness(.9)}a.pale:hover{color:#1F1533;filter:brightness(1.08)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #9158DB;outline-offset:3px}
+summary{list-style:none}summary::-webkit-details-marker{display:none}
+details[open] .pm{transform:rotate(45deg)}
+.pm{transition:transform .18s ease-out}
+.heroimg{position:absolute;left:0;right:0;top:0;height:860px;overflow:hidden}.ph1{object-position:100% 35%}.ph2{object-position:36% 50%}.heroscrim{position:absolute;inset:0}.ph2,.heroscrim{transition:opacity 1.4s ease-in-out}
+.herotext{padding-top:158px;height:634px}.nav{margin-right:auto;margin-left:16px}.btn{white-space:nowrap}
+@media(max-width:1180px){.revgrid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.shots img:first-child{display:none!important}.signin,.navq{display:none}.herotext h1{max-width:min(620px,43vw)!important}.herotext p{max-width:min(430px,40vw)!important}}
+@media(max-width:860px){[data-hero]{display:flex;flex-direction:column;}.herotext,.heroimg{background-color:#406383;transition:background-color 1.4s ease-in-out}[data-slide="1"] .herotext,[data-slide="1"] .heroimg{background-color:#6A5682}.nav{margin:0}.navp{display:none}.flogo{grid-column:1/-1}.gs{flex-direction:column-reverse!important}.gi{flex:0 0 230px!important}.revs{grid-template-columns:minmax(0,1fr)!important}.revgrid{display:flex!important;overflow-x:auto;margin-right:-20px;padding-right:20px;scroll-snap-type:x proximity}.revgrid figure{flex:0 0 260px;scroll-snap-align:start}.docs{display:flex!important;flex:1 1 100%!important;overflow-x:auto;margin-right:-20px;padding-right:20px;scroll-snap-type:x proximity}.docs figure{flex:0 0 210px;scroll-snap-align:start}.heroimg{position:relative;order:1;height:360px}.ph1,.ph2{-webkit-mask-image:linear-gradient(transparent,#000 110px);mask-image:linear-gradient(transparent,#000 110px)}.ph1{object-position:100% 30%;transition:opacity 1.4s ease-in-out}[data-slide="1"] .ph1{opacity:0}.ph2{object-position:66% 30%;top:44px!important;height:calc(100% - 44px)!important;-webkit-mask-image:linear-gradient(transparent,#000 46px);mask-image:linear-gradient(transparent,#000 46px)}.heroscrim{display:none}.herotext h1,.herotext p{max-width:none!important}.herotext{padding-top:132px;height:auto;padding-bottom:24px;width:100%}.programs{order:2;width:100%;margin-top:-36px!important}.shots img{height:168px!important}}
+@media(max-width:860px){.nav{order:3;width:100%;justify-content:space-between}.signin,.navq{display:none}}
+@media(prefers-reduced-motion:reduce){.pm,.ph1,.ph2,.heroscrim,.herotext,.heroimg{transition:none}}
+</style>
+</helmet>
+<div style="font-family: 'Red Hat Text', system-ui, sans-serif; color: #1F1533; font-size: 17px; line-height: 1.5; background: #ffffff; position: relative">
+
+<header style="position: absolute; z-index: 2; top: 0; left: 0; right: 0; max-width: 1360px; margin: 0 auto; box-sizing: border-box; padding: 18px clamp(20px, 3vw, 40px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 32px">
+<a href="#top" aria-label="AbundRX home" style="display: flex"><img src="./assets/70a375cddc2ae6a2830d39fa090da04a.svg" alt="AbundRX" style="height: 42px; width: auto; display: block"></a>
+<nav class="nav" aria-label="Main" style="display: flex; gap: clamp(14px, 2.6vw, 36px); font-weight: 500; font-size: 16px; white-space: nowrap">
+<a href="#weight-loss" style="color: #ffffff; text-decoration: none; padding: 10px 0">Weight loss</a>
+<a href="#ed" style="color: #ffffff; text-decoration: none; padding: 10px 0">Sexual health</a>
+<a href="#how" style="color: #ffffff; text-decoration: none; padding: 10px 0">How it works</a>
+<a href="#pricing" class="navp" style="color: #ffffff; text-decoration: none; padding: 10px 0">Pricing</a>
+<a class="navq" href="#questions" style="color: #ffffff; text-decoration: none; padding: 10px 0">Questions</a>
+</nav>
+<div style="display: flex; align-items: center; gap: 24px; font-weight: 600; font-size: 16px">
+<a class="signin" href="#top" style="color: #ffffff; text-decoration: none; padding: 10px 0">Sign in</a>
+<a class="btn" href="#treatments" style="text-decoration: none; background: {{accent}}; color: #ffffff; padding: 11px 22px; border-radius: 999px">Get started</a>
+</div>
+</header>
+
+<main id="top">
+<section data-hero="" data-slide="{{ slide }}" style="position: relative">
+<div class="heroimg">
+<img class="ph1" src="./assets/dba4c3b125b9c131f05dccd03b873211.jpg" alt="Couple laughing together on a bench at sunset" aria-hidden="{{ hide1 }}" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover">
+<img class="ph2" src="./assets/9c5a686f052143d8e952ebc80dd03dec.jpg" alt="Woman smiling outdoors at dusk, resting her chin on her hand" aria-hidden="{{ hide2 }}" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; opacity: {{ op2 }}">
+<div class="heroscrim" aria-hidden="true" style="background: linear-gradient(90deg, rgba(13, 25, 45, .62), rgba(13, 25, 45, .5) 34%, rgba(13, 25, 45, 0) 64%); opacity: {{ op1 }}"></div>
+<div class="heroscrim" aria-hidden="true" style="background: linear-gradient(180deg, rgba(40, 20, 62, .66), rgba(40, 20, 62, .58) 64px, rgba(40, 20, 62, 0) 190px), linear-gradient(90deg, rgba(40, 20, 62, .74), rgba(40, 20, 62, .64) 34%, rgba(40, 20, 62, 0) 62%); opacity: {{ op2 }}"></div>
+</div>
+<div class="herotext" style="position: relative; max-width: 1360px; margin: 0 auto; box-sizing: border-box; padding-left: clamp(20px, 3vw, 40px); padding-right: clamp(20px, 3vw, 40px)">
+<h1 style="margin: 0; max-width: 620px; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: clamp(52px, 6.4vw, 92px); line-height: .98; letter-spacing: -0.045em; color: #ffffff">Feel better.<br>Live more.</h1>
+<p style="margin: 22px 0 0; max-width: 430px; font-size: 19px; line-height: 1.45; color: #ffffff; text-wrap: balance">Prescription care for weight loss and sexual health. Answer a few questions, and a licensed provider will prescribe treatment if it’s right for you.</p>
+<div class="herodots" role="group" aria-label="Hero photos" style="display: flex; align-items: center; margin: 18px 0 0 -4px">
+<sc-for list="{{ dots }}" as="dot" hint-placeholder-count="2">
+<button type="button" onClick="{{ dot.pick }}" aria-label="{{ dot.label }}" aria-pressed="{{ dot.on }}" style="width: 44px; height: 44px; padding: 0 4px; border: 0; background: none; cursor: pointer"><span style="display: block; height: 4px; border-radius: 2px; background: #ffffff; opacity: {{ dot.op }}; transition: opacity .4s ease-out"></span></button>
+</sc-for>
+<button type="button" onClick="{{ toggle }}" aria-label="{{ toggleLabel }}" style="width: 44px; height: 44px; padding: 0; border: 0; background: none; color: #ffffff; cursor: pointer; display: flex; align-items: center; justify-content: center">
+<sc-if value="{{ playing }}" hint-placeholder-val="{{ true }}"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><rect x="3" y="2" width="3.5" height="12" rx="1"></rect><rect x="9.5" y="2" width="3.5" height="12" rx="1"></rect></svg></sc-if>
+<sc-if value="{{ stopped }}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><path d="M4 2.2v11.6a.8.8 0 0 0 1.2.7l9-5.8a.8.8 0 0 0 0-1.4l-9-5.8a.8.8 0 0 0-1.2.7z"></path></svg></sc-if>
+</button>
+</div>
+</div>
+<div class="programs" style="position: relative; max-width: 1360px; margin: 0 auto; box-sizing: border-box; padding-left: clamp(20px, 3vw, 40px); padding-right: clamp(20px, 3vw, 40px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 16px">
+<article style="background: #CDDECB; color: #12351D; border-radius: 24px; min-height: 226px; box-sizing: border-box; padding: 26px 12px 26px 28px; display: flex; justify-content: space-between; align-items: flex-end; gap: 8px">
+<div style="align-self: stretch; display: flex; flex-direction: column; align-items: flex-start; flex: 1 1 0; min-width: 0">
+<h2 style="margin: 0; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: clamp(25px, 2.2vw, 30px); line-height: 1.1; letter-spacing: -0.025em">Weight loss program</h2>
+<p style="margin: 8px 0 20px; max-width: 270px; line-height: 1.4">Weekly semaglutide or tirzepatide injections</p>
+<a class="btn" href="#weight-loss" style="margin-top: auto; text-decoration: none; font-weight: 600; background: #12351D; color: #ffffff; padding: 13px 22px; border-radius: 999px">Start weight loss</a>
+</div>
+<div class="shots" style="flex: none; display: flex; align-items: flex-end; gap: 10px">
+<img src="./assets/9c67b0f791f81bd36d14474f41bc14e5.png" alt="Vial of compounded semaglutide" style="height: 250px; width: auto; display: block">
+<img src="./assets/ab3f4a5c601e3f5b05a555882840201e.png" alt="Vial of compounded tirzepatide" style="height: 250px; width: auto; display: block">
+</div>
+</article>
+<article style="background: #C6DAEC; color: #16264D; border-radius: 24px; min-height: 226px; box-sizing: border-box; padding: 26px 12px 26px 28px; display: flex; justify-content: space-between; align-items: flex-end; gap: 8px">
+<div style="align-self: stretch; display: flex; flex-direction: column; align-items: flex-start; flex: 1 1 0; min-width: 0">
+<h2 style="margin: 0; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: clamp(25px, 2.2vw, 30px); line-height: 1.1; letter-spacing: -0.025em">Sexual health program</h2>
+<p style="margin: 8px 0 20px; max-width: 270px; line-height: 1.4">Tadalafil or sildenafil tablets for erectile dysfunction</p>
+<a class="btn" href="#ed" style="margin-top: auto; text-decoration: none; font-weight: 600; background: #16264D; color: #ffffff; padding: 13px 22px; border-radius: 999px">Start sexual health</a>
+</div>
+<div class="shots" style="flex: none; display: flex; align-items: flex-end; gap: 0">
+<img src="./assets/e7cfc859c30fbbac5bb74dd7dd6b5da6.png" alt="Bottle of compounded tadalafil" style="height: 208px; width: auto; display: block">
+<img src="./assets/ff0d7ae825e5bde061bd1d9c68c02961.png" alt="Bottle of compounded sildenafil" style="height: 208px; width: auto; display: block">
+</div>
+</article>
+<sc-if value="{{ showThird }}" hint-placeholder-val="{{ false }}">
+<article style="background: #E3D6F5; color: #3A1D66; border-radius: 24px; min-height: 226px; box-sizing: border-box; padding: 26px 28px; display: flex; flex-direction: column; align-items: flex-start">
+<h2 style="margin: 0; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: clamp(25px, 2.2vw, 30px); line-height: 1.1; letter-spacing: -0.025em">[Next program]</h2>
+<p style="margin: 8px 0 20px; line-height: 1.4">[One line on what you treat and how it is taken.]</p>
+<a class="btn" href="#treatments" style="margin-top: auto; text-decoration: none; font-weight: 600; background: #3A1D66; color: #ffffff; padding: 13px 22px; border-radius: 999px">Start [program]</a>
+</article>
+</sc-if>
+</div>
+</section>
+<p style="max-width: 1360px; margin: 0 auto; box-sizing: border-box; padding: 22px clamp(20px, 3vw, 40px) 0; font-size: 15px; color: #5B5170">Prescription required. Compounded medications are not FDA-approved. The FDA does not review them for safety, effectiveness or quality.</p>
+
+<section id="why" style="max-width: 1360px; margin: 0 auto; box-sizing: border-box; padding: clamp(68px, 4.9vw, 78px) clamp(20px, 3vw, 40px) 0">
+<h2 style="margin: 0; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: clamp(34px, 4vw, 56px); line-height: 1.05; letter-spacing: -0.03em; text-wrap: balance">Why AbundRX</h2>
+<div style="margin-top: clamp(28px, 3vw, 44px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 36px 32px">
+<div style="border-top: 2px solid #1F1533; padding-top: 18px"><h3 style="margin: 0; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: 24px; line-height: 1.2; letter-spacing: -0.01em; text-wrap: balance">You see the full price first</h3><p style="margin: 10px 0 0; color: #4C4263">Your monthly price is clear before you start, with no membership fee on top.</p></div>
+<div style="border-top: 2px solid #1F1533; padding-top: 18px"><h3 style="margin: 0; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: 24px; line-height: 1.2; letter-spacing: -0.01em; text-wrap: balance">A provider decides, not an algorithm</h3><p style="margin: 10px 0 0; color: #4C4263">A licensed provider reads your answers and only prescribes what’s safe for you.</p></div>
+<div style="border-top: 2px solid #1F1533; padding-top: 18px"><h3 style="margin: 0; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: 24px; line-height: 1.2; letter-spacing: -0.01em; text-wrap: balance">Your care team stays with you</h3><p style="margin: 10px 0 0; color: #4C4263">Ask about dosing or side effects for as long as you’re in treatment.</p></div>
+<div style="border-top: 2px solid #1F1533; padding-top: 18px"><h3 style="margin: 0; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: 24px; line-height: 1.2; letter-spacing: -0.01em; text-wrap: balance">One place for both programs</h3><p style="margin: 10px 0 0; color: #4C4263">Get help with weight and sexual health from a team that sees your full history.</p></div>
+</div>
+</section>
+<section id="how" style="max-width: 1360px; margin: 0 auto; box-sizing: border-box; padding: clamp(68px, 4.9vw, 78px) clamp(20px, 3vw, 40px) 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 40px clamp(40px, 6vw, 96px); align-items: center">
+<div>
+<h2 style="margin: 0; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: clamp(34px, 4vw, 56px); line-height: 1.05; letter-spacing: -0.03em; text-wrap: balance">Three steps, all from your phone</h2>
+<ol style="list-style: none; margin: clamp(28px, 3vw, 44px) 0 0; padding: 0">
+<li style="border-top: 1px solid #CFC8DC; padding: 19px 0 21px; display: flex; gap: 28px"><span style="font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: 24px; line-height: 1.2; color: #7A3FC6; flex: none; width: 20px">1</span><div><h3 style="margin: 0 0 6px; font-size: 24px; line-height: 1.2; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600;">Tell us about your health</h3><p style="margin: 0; max-width: 460px; color: #4C4263">Pick a program and answer questions about your history, medications and goals. It’s [free] and takes about [X] minutes.</p></div></li>
+<li style="border-top: 1px solid #CFC8DC; padding: 19px 0 21px; display: flex; gap: 28px"><span style="font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: 24px; line-height: 1.2; color: #7A3FC6; flex: none; width: 20px">2</span><div><h3 style="margin: 0 0 6px; font-size: 24px; line-height: 1.2; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600;">A provider reviews it</h3><p style="margin: 0; max-width: 460px; color: #4C4263">A provider licensed in your state decides if treatment is right for you, and may ask more first. If it isn’t, [you get a full refund].</p></div></li>
+<li style="border-top: 1px solid #CFC8DC; padding: 19px 0 21px; display: flex; gap: 28px"><span style="font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: 24px; line-height: 1.2; color: #7A3FC6; flex: none; width: 20px">3</span><div><h3 style="margin: 0 0 6px; font-size: 24px; line-height: 1.2; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600;">Your medication ships</h3><p style="margin: 0; max-width: 460px; color: #4C4263">If prescribed, a licensed pharmacy sends your medication within [X] business days, with [free, tracked delivery].</p></div></li>
+</ol>
+</div>
+<img src="./assets/80bf5dd1d7cd4cc56780f9bb20d52295.jpg" alt="Hands opening a plain cardboard delivery box" style="display: block; width: 100%; aspect-ratio: 7 / 6; object-fit: cover; object-position: 45% 50%; border-radius: 28px">
+</section>
+
+<section id="treatments" style="max-width: 1360px; margin: 0 auto; box-sizing: border-box; padding: clamp(68px, 4.9vw, 78px) clamp(20px, 3vw, 40px) 0">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px">
+<h2 style="margin: 0; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: clamp(34px, 4vw, 56px); line-height: 1.05; letter-spacing: -0.03em">Our treatments</h2>
+<div role="group" aria-label="Filter treatments" style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{ tabs }}" as="tab" hint-placeholder-count="3">
+<button type="button" onClick="{{ tab.pick }}" aria-pressed="{{ tab.on }}" style="font: 600 16px 'Red Hat Text', system-ui, sans-serif; cursor: pointer; min-height: 46px; padding: 0 20px; border-radius: 999px; border: 1.5px solid #1F1533; background: {{ tab.bg }}; color: {{ tab.fg }}">{{ tab.label }}</button>
+</sc-for>
+</div>
+</div>
+<div style="margin-top: 36px; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); gap: 44px 16px">
+<sc-if value="{{ showWeight }}" hint-placeholder-val="{{ true }}">
+<article id="weight-loss" style="display: flex; flex-direction: column">
+<div style="background: #CDDECB; border-radius: 20px; height: 286px; display: flex; align-items: center; justify-content: center"><img src="./assets/9c67b0f791f81bd36d14474f41bc14e5.png" alt="" style="height: 236px; width: auto"></div>
+<h3 style="margin: 20px 0 4px; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: 24px; line-height: 1.2">Compounded semaglutide</h3>
+<p style="margin: 0; color: #4C4263">Weight loss. A once-weekly GLP-1 injection.</p>
+<p style="margin: 6px 0 18px; color: #4C4263; flex: 1">5 mg / 2 mL vial</p>
+<a href="#start" aria-label="See if semaglutide is right for you" style="text-align: center; text-decoration: none; font-weight: 600; border: 1.5px solid #1F1533; border-radius: 999px; padding: 12px 20px">See if you qualify</a>
+</article>
+<article style="display: flex; flex-direction: column">
+<div style="background: #F0E3BC; border-radius: 20px; height: 286px; display: flex; align-items: center; justify-content: center"><img src="./assets/ab3f4a5c601e3f5b05a555882840201e.png" alt="" style="height: 236px; width: auto"></div>
+<h3 style="margin: 20px 0 4px; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: 24px; line-height: 1.2">Compounded tirzepatide</h3>
+<p style="margin: 0; color: #4C4263">Weight loss. A once-weekly GIP and GLP-1 injection.</p>
+<p style="margin: 6px 0 18px; color: #4C4263; flex: 1">5 mg / 2 mL vial</p>
+<a href="#start" aria-label="See if tirzepatide is right for you" style="text-align: center; text-decoration: none; font-weight: 600; border: 1.5px solid #1F1533; border-radius: 999px; padding: 12px 20px">See if you qualify</a>
+</article>
+</sc-if>
+<sc-if value="{{ showEd }}" hint-placeholder-val="{{ true }}">
+<article id="ed" style="display: flex; flex-direction: column">
+<div style="background: #C6DAEC; border-radius: 20px; height: 286px; display: flex; align-items: center; justify-content: center"><img src="./assets/e7cfc859c30fbbac5bb74dd7dd6b5da6.png" alt="" style="height: 228px; width: auto"></div>
+<h3 style="margin: 20px 0 4px; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: 24px; line-height: 1.2">Compounded tadalafil</h3>
+<p style="margin: 0; color: #4C4263">Sexual health. An ED tablet that also contains Pycnogenol.</p>
+<p style="margin: 6px 0 18px; color: #4C4263; flex: 1">20 mg / Pycnogenol 25 mg</p>
+<a href="#start" aria-label="See if tadalafil is right for you" style="text-align: center; text-decoration: none; font-weight: 600; border: 1.5px solid #1F1533; border-radius: 999px; padding: 12px 20px">See if you qualify</a>
+</article>
+<article style="display: flex; flex-direction: column">
+<div style="background: #EFD3D5; border-radius: 20px; height: 286px; display: flex; align-items: center; justify-content: center"><img src="./assets/ff0d7ae825e5bde061bd1d9c68c02961.png" alt="" style="height: 228px; width: auto"></div>
+<h3 style="margin: 20px 0 4px; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: 24px; line-height: 1.2">Compounded sildenafil</h3>
+<p style="margin: 0; color: #4C4263">Sexual health. An ED tablet that also contains Pycnogenol.</p>
+<p style="margin: 6px 0 18px; color: #4C4263; flex: 1">80 mg / Pycnogenol 50 mg</p>
+<a href="#start" aria-label="See if sildenafil is right for you" style="text-align: center; text-decoration: none; font-weight: 600; border: 1.5px solid #1F1533; border-radius: 999px; padding: 12px 20px">See if you qualify</a>
+</article>
+</sc-if>
+</div>
+</section>
+
+<section id="pricing" style="max-width: 1360px; margin: 0 auto; box-sizing: border-box; padding: clamp(68px, 4.9vw, 78px) clamp(20px, 3vw, 40px) 0">
+<h2 style="margin: 0; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: clamp(34px, 4vw, 56px); line-height: 1.05; letter-spacing: -0.03em; text-wrap: balance">Clear pricing</h2>
+<div style="margin-top: 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 16px">
+<article style="background: #CDDECB; color: #12351D; border-radius: 24px; padding: clamp(24px, 2.2vw, 32px); box-sizing: border-box; display: flex; flex-direction: column">
+<h3 style="margin: 0 0 16px; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: clamp(25px, 2.2vw, 30px); line-height: 1.1; letter-spacing: -0.025em">Weight loss</h3>
+<dl style="margin: 0 0 18px; border-bottom: 1px solid #A6C1A4"><div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 16px; padding: 13px 0; border-top: 1px solid #A6C1A4"><dt style="font-size: 18px">Semaglutide</dt><dd style="margin: 0; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: 22px">[$XXX] a month</dd></div><div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 16px; padding: 13px 0; border-top: 1px solid #A6C1A4"><dt style="font-size: 18px">Tirzepatide</dt><dd style="margin: 0; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: 22px">[$XXX] a month</dd></div></dl>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 9px; line-height: 1.4"><li style="display: flex; gap: 10px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" style="flex: none; margin-top: 3px"><path d="M4 10.5l4 4 8-9" fill="none" stroke="#12351D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Provider review</span></li><li style="display: flex; gap: 10px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" style="flex: none; margin-top: 3px"><path d="M4 10.5l4 4 8-9" fill="none" stroke="#12351D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Medication, if prescribed</span></li><li style="display: flex; gap: 10px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" style="flex: none; margin-top: 3px"><path d="M4 10.5l4 4 8-9" fill="none" stroke="#12351D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>[Injection supplies]</span></li><li style="display: flex; gap: 10px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" style="flex: none; margin-top: 3px"><path d="M4 10.5l4 4 8-9" fill="none" stroke="#12351D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Messages with your care team</span></li></ul>
+<div style="margin-top: auto; padding-top: 26px"><a class="btn" href="#weight-loss" style="display: inline-block; text-decoration: none; font-weight: 600; background: #12351D; color: #ffffff; padding: 13px 22px; border-radius: 999px">Start weight loss</a></div>
+</article>
+<article style="background: #C6DAEC; color: #16264D; border-radius: 24px; padding: clamp(24px, 2.2vw, 32px); box-sizing: border-box; display: flex; flex-direction: column">
+<h3 style="margin: 0 0 16px; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: clamp(25px, 2.2vw, 30px); line-height: 1.1; letter-spacing: -0.025em">Sexual health</h3>
+<dl style="margin: 0 0 18px; border-bottom: 1px solid #9BBAD6"><div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 16px; padding: 13px 0; border-top: 1px solid #9BBAD6"><dt style="font-size: 18px">Tadalafil</dt><dd style="margin: 0; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: 22px">[$XXX] a month</dd></div><div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 16px; padding: 13px 0; border-top: 1px solid #9BBAD6"><dt style="font-size: 18px">Sildenafil</dt><dd style="margin: 0; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: 22px">[$XXX] a month</dd></div></dl>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 9px; line-height: 1.4"><li style="display: flex; gap: 10px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" style="flex: none; margin-top: 3px"><path d="M4 10.5l4 4 8-9" fill="none" stroke="#16264D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Provider review</span></li><li style="display: flex; gap: 10px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" style="flex: none; margin-top: 3px"><path d="M4 10.5l4 4 8-9" fill="none" stroke="#16264D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Medication, if prescribed</span></li><li style="display: flex; gap: 10px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" style="flex: none; margin-top: 3px"><path d="M4 10.5l4 4 8-9" fill="none" stroke="#16264D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>[Plain packaging]</span></li><li style="display: flex; gap: 10px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" style="flex: none; margin-top: 3px"><path d="M4 10.5l4 4 8-9" fill="none" stroke="#16264D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>Messages with your care team</span></li></ul>
+<div style="margin-top: auto; padding-top: 26px"><a class="btn" href="#ed" style="display: inline-block; text-decoration: none; font-weight: 600; background: #16264D; color: #ffffff; padding: 13px 22px; border-radius: 999px">Start sexual health</a></div>
+</article>
+<div style="background: #26173F; color: #ffffff; border-radius: 24px; padding: clamp(24px, 2.2vw, 32px); box-sizing: border-box; display: flex; flex-direction: column">
+<h3 style="margin: 0 0 22px; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: clamp(25px, 2.2vw, 30px); line-height: 1.1; letter-spacing: -0.025em">What you won’t pay for</h3>
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 9px; line-height: 1.4; gap: 14px; font-size: 18px"><li style="display: flex; gap: 10px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" style="flex: none; margin-top: 3px"><path d="M5 5l10 10M15 5L5 15" fill="none" stroke="#C3A0F2" stroke-width="2.2" stroke-linecap="round"></path></svg><span>Membership fees</span></li><li style="display: flex; gap: 10px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" style="flex: none; margin-top: 3px"><path d="M5 5l10 10M15 5L5 15" fill="none" stroke="#C3A0F2" stroke-width="2.2" stroke-linecap="round"></path></svg><span>Hidden charges at checkout</span></li><li style="display: flex; gap: 10px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" style="flex: none; margin-top: 3px"><path d="M5 5l10 10M15 5L5 15" fill="none" stroke="#C3A0F2" stroke-width="2.2" stroke-linecap="round"></path></svg><span>[Shipping]</span></li><li style="display: flex; gap: 10px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" style="flex: none; margin-top: 3px"><path d="M5 5l10 10M15 5L5 15" fill="none" stroke="#C3A0F2" stroke-width="2.2" stroke-linecap="round"></path></svg><span>[Canceling your plan]</span></li><li style="display: flex; gap: 10px"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" style="flex: none; margin-top: 3px"><path d="M5 5l10 10M15 5L5 15" fill="none" stroke="#C3A0F2" stroke-width="2.2" stroke-linecap="round"></path></svg><span>[A review that doesn’t end in a prescription]</span></li></ul>
+<p style="margin: auto 0 0; padding-top: 26px; font-size: 15px; color: #CDBFE2">[If the price goes up with your dose, say so here.]</p>
+</div>
+</div>
+</section>
+<section id="providers" style="margin-top: clamp(68px, 4.9vw, 78px); background: #F3EDFB">
+<div style="max-width: 1360px; margin: 0 auto; box-sizing: border-box; padding: clamp(52px, 4.6vw, 72px) clamp(20px, 3vw, 40px)">
+<div style="display: flex; flex-wrap: wrap; gap: 40px clamp(40px, 5vw, 80px); align-items: center">
+<div style="flex: 1 1 340px">
+<h2 style="margin: 0; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: clamp(34px, 4vw, 56px); line-height: 1.05; letter-spacing: -0.03em; text-wrap: balance">Real providers make the call</h2>
+<p style="margin: 20px 0 0; max-width: 460px; font-size: 19px; color: #4C4263">Your prescription is a medical decision. If a treatment isn’t safe for you, your provider will tell you and won’t prescribe it.</p>
+</div>
+<div class="docs" style="flex: 2 1 620px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); gap: 24px 16px">
+<figure style="margin: 0"><img src="./assets/291e4c93dd063a8bb90134648228f3fc.jpg" alt="Provider in a white coat holding a clipboard" style="display: block; width: 100%; aspect-ratio: 260 / 306; object-fit: cover; border-radius: 20px"><figcaption style="margin-top: 14px; line-height: 1.4"><strong style="display: block; font-weight: 600">[Provider name]</strong><span style="color: #4C4263; font-size: 15px">[Credentials, states licensed]</span></figcaption></figure>
+<figure style="margin: 0"><img src="./assets/c1e1b41a4efe8699b90e0f33f3cc3612.jpg" alt="Provider with glasses and a red stethoscope, smiling at a desk" style="display: block; width: 100%; aspect-ratio: 260 / 306; object-fit: cover; border-radius: 20px"><figcaption style="margin-top: 14px; line-height: 1.4"><strong style="display: block; font-weight: 600">[Provider name]</strong><span style="color: #4C4263; font-size: 15px">[Credentials, states licensed]</span></figcaption></figure>
+<figure style="margin: 0"><img src="./assets/2b56c77ef4d50af3f6ad39edbcb6d71c.jpg" alt="Provider in a white coat with arms crossed, smiling" style="display: block; width: 100%; aspect-ratio: 260 / 306; object-fit: cover; border-radius: 20px"><figcaption style="margin-top: 14px; line-height: 1.4"><strong style="display: block; font-weight: 600">[Provider name]</strong><span style="color: #4C4263; font-size: 15px">[Credentials, states licensed]</span></figcaption></figure>
+</div>
+</div>
+</div>
+</section>
+
+<section id="support" style="max-width: 1360px; margin: 0 auto; box-sizing: border-box; padding: clamp(68px, 4.9vw, 78px) clamp(20px, 3vw, 40px) 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 40px clamp(40px, 6vw, 96px); align-items: center">
+<div>
+<h2 style="margin: 0; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: clamp(34px, 4vw, 56px); line-height: 1.05; letter-spacing: -0.03em; text-wrap: balance">Care continues after your first order</h2>
+<dl style="margin: clamp(28px, 3vw, 40px) 0 0">
+<div style="border-top: 1px solid #CFC8DC; padding: 14px 0 16px"><dt style="font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: 22px; line-height: 1.25">Ask a question any time</dt><dd style="margin: 5px 0 0; max-width: 500px; color: #4C4263">Send your care team a message about dosing, side effects or anything else. We reply within [X hours].</dd></div>
+<div style="border-top: 1px solid #CFC8DC; padding: 14px 0 16px"><dt style="font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: 22px; line-height: 1.25">Check in before each refill</dt><dd style="margin: 5px 0 0; max-width: 500px; color: #4C4263">Tell us how you’re doing. Your provider reviews it before approving more medication.</dd></div>
+<div style="border-top: 1px solid #CFC8DC; padding: 14px 0 16px"><dt style="font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: 22px; line-height: 1.25">Change your plan when you need to</dt><dd style="margin: 5px 0 0; max-width: 500px; color: #4C4263">If a treatment isn’t working for you, your provider can adjust the dose, suggest another option or stop it.</dd></div>
+<div style="border-top: 1px solid #CFC8DC; padding: 14px 0 16px"><dt style="font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: 22px; line-height: 1.25">Pause or cancel</dt><dd style="margin: 5px 0 0; max-width: 500px; color: #4C4263">[Your pause and cancellation policy, in one sentence.]</dd></div>
+</dl>
+<p style="margin: 0; font-size: 15px; color: #5B5170">Messages aren’t for emergencies. If you have severe symptoms, call 911.</p>
+</div>
+<figure style="margin: 0">
+<img src="./assets/c65c4a9d0c611807111dcecf7ddf6564.jpg" alt="Phone on a table showing an example chat in AbundRX. The patient writes: I’ve felt queasy since my last injection. Is that normal? The care team replies that nausea is common, asks how often it happens and whether they can keep fluids down, then says a provider will reply before the next dose." style="display: block; width: 100%; aspect-ratio: 9 / 8; object-fit: cover; border-radius: 28px">
+<figcaption style="margin-top: 14px; font-size: 15px; color: #5B5170">Example conversation with a care team</figcaption>
+</figure>
+</section>
+<sc-if value="{{ showReviews }}" hint-placeholder-val="{{ true }}">
+<section id="reviews" style="max-width: 1360px; margin: 0 auto; box-sizing: border-box; padding: clamp(68px, 4.9vw, 78px) clamp(20px, 3vw, 40px) 0">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 48px">
+<h2 style="margin: 0; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: clamp(34px, 4vw, 56px); line-height: 1.05; letter-spacing: -0.03em">What patients say</h2>
+<p style="margin: 0; font-size: 18px; color: #4C4263"><strong style="font-weight: 600; color: #1F1533">[X.X] out of 5</strong> from [number] reviews on <a href="#reviews">[review site]</a></p>
+</div>
+<figure class="revs" style="margin: 36px 0 0; background: #CDDECB; color: #12351D; border-radius: 24px; overflow: hidden; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr)">
+<div style="position: relative; min-height: 350px"><img src="./assets/07fb0feb00a426ea32d2b6c2f4886d01.jpg" alt="" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; object-position: 55% 22%"></div>
+<div style="box-sizing: border-box; padding: clamp(24px, 3.4vw, 48px); display: flex; flex-direction: column; justify-content: space-between; gap: 32px">
+<blockquote style="margin: 0; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: clamp(25px, 2.8vw, 40px); line-height: 1.15; letter-spacing: -0.02em; text-wrap: pretty">[Main verified review goes here, word for word. One about the care works better than one about pounds lost.]</blockquote>
+<figcaption style="line-height: 1.4"><strong style="display: block; font-weight: 600">[First name, last initial]</strong>[Program, month and year]</figcaption>
+</div>
+</figure>
+<div class="revgrid" style="margin-top: 16px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px">
+<figure style="margin: 0; background: #F0E3BC; color: #43300A; border-radius: 24px; overflow: hidden; display: flex; flex-direction: column">
+<div style="position: relative; width: 100%; aspect-ratio: 5 / 4"><img src="./assets/5f34da693476114799ec2aa5b7652abc.jpg" alt="" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover"></div>
+<div style="padding: 22px 22px 26px; flex: 1; display: flex; flex-direction: column; justify-content: space-between; gap: 22px">
+<blockquote style="margin: 0; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.3; letter-spacing: -0.01em">[Verified review, two or three sentences.]</blockquote>
+<figcaption style="line-height: 1.4; font-size: 16px"><strong style="display: block; font-weight: 600">[First name, last initial]</strong>[Program, month and year]</figcaption>
+</div>
+</figure>
+<figure style="margin: 0; background: #C6DAEC; color: #16264D; border-radius: 24px; overflow: hidden; display: flex; flex-direction: column">
+<div style="position: relative; width: 100%; aspect-ratio: 5 / 4"><img src="./assets/e38ddc54e120609ba0fa438971892040.jpg" alt="" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover"></div>
+<div style="padding: 22px 22px 26px; flex: 1; display: flex; flex-direction: column; justify-content: space-between; gap: 22px">
+<blockquote style="margin: 0; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.3; letter-spacing: -0.01em">[Verified review, two or three sentences.]</blockquote>
+<figcaption style="line-height: 1.4; font-size: 16px"><strong style="display: block; font-weight: 600">[First name, last initial]</strong>[Program, month and year]</figcaption>
+</div>
+</figure>
+<figure style="margin: 0; background: #EFD3D5; color: #4F1A23; border-radius: 24px; overflow: hidden; display: flex; flex-direction: column">
+<div style="position: relative; width: 100%; aspect-ratio: 5 / 4"><img src="./assets/282f8cc60c416094f5071e381bed2ef6.jpg" alt="" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover"></div>
+<div style="padding: 22px 22px 26px; flex: 1; display: flex; flex-direction: column; justify-content: space-between; gap: 22px">
+<blockquote style="margin: 0; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.3; letter-spacing: -0.01em">[Verified review, two or three sentences.]</blockquote>
+<figcaption style="line-height: 1.4; font-size: 16px"><strong style="display: block; font-weight: 600">[First name, last initial]</strong>[Program, month and year]</figcaption>
+</div>
+</figure>
+<figure style="margin: 0; background: #E3D6F5; color: #3A1D66; border-radius: 24px; overflow: hidden; display: flex; flex-direction: column">
+<div style="position: relative; width: 100%; aspect-ratio: 5 / 4"><img src="./assets/38444b5a001536927b8b71eff0f7e45e.jpg" alt="" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover"></div>
+<div style="padding: 22px 22px 26px; flex: 1; display: flex; flex-direction: column; justify-content: space-between; gap: 22px">
+<blockquote style="margin: 0; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.3; letter-spacing: -0.01em">[Verified review, two or three sentences.]</blockquote>
+<figcaption style="line-height: 1.4; font-size: 16px"><strong style="display: block; font-weight: 600">[First name, last initial]</strong>[Program, month and year]</figcaption>
+</div>
+</figure>
+</div>
+<p style="margin: 18px 0 0; max-width: 1280px; font-size: 15px; color: #5B5170">[Once real reviews are in: Reviews are from verified patients and shared with permission. Say here if anyone was paid or given a discount.] Individual results vary.</p>
+</section>
+</sc-if>
+<section id="safety" style="max-width: 1360px; margin: 0 auto; box-sizing: border-box; padding: clamp(68px, 4.9vw, 78px) clamp(20px, 3vw, 40px) 0">
+<h2 style="margin: 0; max-width: 760px; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: clamp(34px, 4vw, 56px); line-height: 1.05; letter-spacing: -0.03em; text-wrap: balance">Who shouldn’t take these medications</h2>
+<div style="margin-top: clamp(28px, 3.4vw, 48px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 48px clamp(40px, 6vw, 96px)">
+<div>
+<h3 style="margin: 0 0 14px; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: 26px; color: #12351D">Semaglutide and tirzepatide</h3>
+<p style="margin: 0 0 14px">Don’t take them if you or a family member has had medullary thyroid cancer, or if you have MEN 2. Medicines in this class caused thyroid tumors in rodents. It isn’t known whether they do in people.</p>
+<p style="margin: 0 0 14px">Tell your provider if you’ve had pancreatitis, gallbladder or kidney problems, or diabetic eye disease, or if you’re pregnant, breastfeeding or planning a pregnancy.</p>
+<p style="margin: 0; color: #4C4263">Common side effects include nausea, vomiting, diarrhea, constipation and stomach pain.</p>
+</div>
+<div>
+<h3 style="margin: 0 0 14px; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: 26px; color: #16264D">Tadalafil and sildenafil</h3>
+<p style="margin: 0 0 14px">Never take them with nitrates, such as nitroglycerin or “poppers”, or with riociguat. The combination can drop your blood pressure to a dangerous level.</p>
+<p style="margin: 0 0 14px">Tell your provider about any heart condition, past stroke, or alpha-blocker or blood pressure medicine. Get emergency help for chest pain, sudden vision or hearing loss, or an erection lasting over 4 hours.</p>
+<p style="margin: 0; color: #4C4263">Common side effects include headache, flushing, indigestion, stuffy nose and back pain.</p>
+</div>
+</div>
+</section>
+
+<section id="guides" style="max-width: 1360px; margin: 0 auto; box-sizing: border-box; padding: clamp(68px, 4.9vw, 78px) clamp(20px, 3vw, 40px) 0">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 48px">
+<h2 style="margin: 0; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: clamp(34px, 4vw, 56px); line-height: 1.05; letter-spacing: -0.03em; text-wrap: balance">Health guides</h2>
+<a href="#guides" style="font-weight: 600; padding: 10px 0">See all guides</a>
+</div>
+<div style="margin-top: 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 16px">
+<article style="background: #CDDECB; color: #12351D; border-radius: 24px; overflow: hidden">
+<img src="./assets/b5ff58521a8a25d0badb5ad0f79c35b4.jpg" alt="Compounded semaglutide and tirzepatide vials with a capped syringe" style="display: block; width: 100%; aspect-ratio: 8 / 5; object-fit: cover; object-position: 50% 72%">
+<div style="padding: 22px 26px 26px"><h3 style="margin: 0; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: 24px; line-height: 1.15; letter-spacing: -0.02em; text-wrap: balance"><a href="#guides" style="color: #12351D; text-decoration: none">What to expect from weekly GLP-1 injections</a></h3><p style="margin: 8px 0 0; line-height: 1.45">How they work and which side effects to report.</p><p style="margin: 12px 0 0; font-size: 15px">Reviewed by [provider name], [date]</p></div>
+</article>
+<article style="background: #F0E3BC; color: #43300A; border-radius: 24px; overflow: hidden">
+<img src="./assets/57a9e573aeaab2c22445b62564003441.jpg" alt="Halved boiled eggs, blueberries, almonds and a glass of water" style="display: block; width: 100%; aspect-ratio: 8 / 5; object-fit: cover; object-position: 50% 62%">
+<div style="padding: 22px 26px 26px"><h3 style="margin: 0; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: 24px; line-height: 1.15; letter-spacing: -0.02em; text-wrap: balance"><a href="#guides" style="color: #43300A; text-decoration: none">Eating well when you’re less hungry</a></h3><p style="margin: 8px 0 0; line-height: 1.45">Simple ways to get enough protein, fiber and fluids.</p><p style="margin: 12px 0 0; font-size: 15px">Reviewed by [provider name], [date]</p></div>
+</article>
+<article style="background: #C6DAEC; color: #16264D; border-radius: 24px; overflow: hidden">
+<img src="./assets/4d0bfffad1c6c9c9ef0bd58320bcaf45.jpg" alt="Compounded tadalafil and sildenafil bottles with yellow and blue tablets" style="display: block; width: 100%; aspect-ratio: 8 / 5; object-fit: cover; object-position: 50% 60%">
+<div style="padding: 22px 26px 26px"><h3 style="margin: 0; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: 24px; line-height: 1.15; letter-spacing: -0.02em; text-wrap: balance"><a href="#guides" style="color: #16264D; text-decoration: none">Tadalafil or sildenafil: what’s the difference?</a></h3><p style="margin: 8px 0 0; line-height: 1.45">How each is taken and who shouldn’t take them.</p><p style="margin: 12px 0 0; font-size: 15px">Reviewed by [provider name], [date]</p></div>
+</article>
+</div>
+</section>
+<section id="questions" style="max-width: 1360px; margin: 0 auto; box-sizing: border-box; padding: clamp(68px, 4.9vw, 78px) clamp(20px, 3vw, 40px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 32px clamp(40px, 6vw, 96px)">
+<h2 style="margin: 0; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: clamp(34px, 4vw, 56px); line-height: 1.05; letter-spacing: -0.03em">Common questions</h2>
+<div style="border-bottom: 1px solid #CFC8DC">
+<details open="" style="border-top: 1px solid #CFC8DC"><summary style="cursor: pointer; display: flex; justify-content: space-between; gap: 24px; padding: 16px 0; font-weight: 600; font-size: 19px">What does “compounded” mean?<svg class="pm" aria-hidden="true" width="22" height="22" viewBox="0 0 22 22" style="flex: none; margin-top: 3px"><path d="M11 3v16M3 11h16" stroke="#7A3FC6" stroke-width="2" stroke-linecap="round"></path></svg></summary><p style="margin: 0 0 24px; color: #4C4263">A licensed pharmacy prepares the medication for an individual patient’s prescription. Compounded medications are not FDA-approved, so the FDA hasn’t checked their safety, effectiveness or quality before sale.</p></details>
+<details style="border-top: 1px solid #CFC8DC"><summary style="cursor: pointer; display: flex; justify-content: space-between; gap: 24px; padding: 16px 0; font-weight: 600; font-size: 19px">Am I guaranteed a prescription?<svg class="pm" aria-hidden="true" width="22" height="22" viewBox="0 0 22 22" style="flex: none; margin-top: 3px"><path d="M11 3v16M3 11h16" stroke="#7A3FC6" stroke-width="2" stroke-linecap="round"></path></svg></summary><p style="margin: 0 0 24px; color: #4C4263">No. A provider reviews your answers and prescribes only if treatment is medically appropriate. If it isn’t, [YOUR REFUND POLICY].</p></details>
+<details style="border-top: 1px solid #CFC8DC"><summary style="cursor: pointer; display: flex; justify-content: space-between; gap: 24px; padding: 16px 0; font-weight: 600; font-size: 19px">Can I get weight loss and ED treatment together?<svg class="pm" aria-hidden="true" width="22" height="22" viewBox="0 0 22 22" style="flex: none; margin-top: 3px"><path d="M11 3v16M3 11h16" stroke="#7A3FC6" stroke-width="2" stroke-linecap="round"></path></svg></summary><p style="margin: 0 0 24px; color: #4C4263">You can ask about both. Your provider will look at your full history and every medication you take before deciding.</p></details>
+<details style="border-top: 1px solid #CFC8DC"><summary style="cursor: pointer; display: flex; justify-content: space-between; gap: 24px; padding: 16px 0; font-weight: 600; font-size: 19px">Do I need insurance?<svg class="pm" aria-hidden="true" width="22" height="22" viewBox="0 0 22 22" style="flex: none; margin-top: 3px"><path d="M11 3v16M3 11h16" stroke="#7A3FC6" stroke-width="2" stroke-linecap="round"></path></svg></summary><p style="margin: 0 0 24px; color: #4C4263">[YOUR INSURANCE AND HSA/FSA POLICY]</p></details>
+<details style="border-top: 1px solid #CFC8DC"><summary style="cursor: pointer; display: flex; justify-content: space-between; gap: 24px; padding: 16px 0; font-weight: 600; font-size: 19px">Will the package show what’s inside?<svg class="pm" aria-hidden="true" width="22" height="22" viewBox="0 0 22 22" style="flex: none; margin-top: 3px"><path d="M11 3v16M3 11h16" stroke="#7A3FC6" stroke-width="2" stroke-linecap="round"></path></svg></summary><p style="margin: 0 0 24px; color: #4C4263">[YOUR PACKAGING AND SHIPPING DETAILS]</p></details>
+</div>
+</section>
+</main>
+
+<footer style="background: #26173F; color: #E6DDF3">
+<div style="max-width: 1360px; margin: 0 auto; box-sizing: border-box; padding: clamp(52px, 4.6vw, 72px) clamp(20px, 3vw, 40px) 40px">
+<div id="start" style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 32px">
+<h2 style="margin: 0; flex: 1 1 420px; max-width: 700px; font-family: 'Red Hat Display', system-ui, sans-serif; font-weight: 600; font-size: clamp(38px, 4.2vw, 60px); line-height: 1; letter-spacing: -0.035em; color: #ffffff; text-wrap: balance">What would you like help with?</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a class="pale" href="#top" style="text-decoration: none; font-weight: 600; font-size: 18px; background: #CDDECB; color: #12351D; padding: 16px 28px; border-radius: 999px">Start weight loss</a>
+<a class="pale" href="#top" style="text-decoration: none; font-weight: 600; font-size: 18px; background: #C6DAEC; color: #16264D; padding: 16px 28px; border-radius: 999px">Start sexual health</a>
+</div>
+</div>
+<div style="margin-top: clamp(36px, 3.2vw, 48px); padding-top: 28px; border-top: 1px solid #554271; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); gap: 32px">
+<div class="flogo"><img src="./assets/70a375cddc2ae6a2830d39fa090da04a.svg" alt="AbundRX" style="height: 42px; width: auto; display: block"></div>
+<nav aria-label="Treatments" style="display: flex; flex-direction: column"><strong style="color: #ffffff; padding: 6px 0">Treatments</strong><a href="#weight-loss" style="color: #E6DDF3; padding: 8px 0">Weight loss</a><a href="#ed" style="color: #E6DDF3; padding: 8px 0">Sexual health</a><a href="#pricing" style="color: #E6DDF3; padding: 8px 0">Pricing</a></nav>
+<nav aria-label="Help" style="display: flex; flex-direction: column"><strong style="color: #ffffff; padding: 6px 0">Help</strong><a href="#how" style="color: #E6DDF3; padding: 8px 0">How it works</a><a href="#support" style="color: #E6DDF3; padding: 8px 0">Ongoing support</a><a href="#questions" style="color: #E6DDF3; padding: 8px 0">Questions</a><a href="#top" style="color: #E6DDF3; padding: 8px 0">Sign in</a></nav>
+<nav aria-label="Learn" style="display: flex; flex-direction: column"><strong style="color: #ffffff; padding: 6px 0">Learn</strong><a href="#guides" style="color: #E6DDF3; padding: 8px 0">Health guides</a><a href="#reviews" style="color: #E6DDF3; padding: 8px 0">Patient reviews</a><a href="#safety" style="color: #E6DDF3; padding: 8px 0">Safety information</a></nav>
+<nav aria-label="Legal" style="display: flex; flex-direction: column"><strong style="color: #ffffff; padding: 6px 0">Legal</strong><a href="#top" style="color: #E6DDF3; padding: 8px 0">Privacy policy</a><a href="#top" style="color: #E6DDF3; padding: 8px 0">Terms of service</a><a href="#top" style="color: #E6DDF3; padding: 8px 0">Telehealth consent</a></nav>
+<div><strong style="display: block; color: #ffffff; padding: 6px 0">Contact</strong><p style="margin: 8px 0">[SUPPORT PHONE]<br>[SUPPORT EMAIL]<br>[BUSINESS ADDRESS]</p></div>
+</div>
+<ul style="list-style: none; margin: 26px 0 0; padding: 20px 0; border-top: 1px solid #554271; border-bottom: 1px solid #554271; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 24px 32px; align-items: center">
+<li style="display: flex; align-items: center; gap: 16px"><img src="./assets/adc6825a902a8fad60b53e5c1db70385.svg" alt="LegitScript certified" style="width: 84px; height: auto; display: block"></li>
+<li style="display: flex; align-items: center; gap: 14px"><svg aria-hidden="true" width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#C3A0F2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M8 15h24v17H8zM6 8h28v7H6zM20 19v9M15.5 23.5h9"></path></svg><span style="line-height: 1.3"><strong style="display: block; font-weight: 600; color: #ffffff">Licensed U.S. pharmacy</strong><span style="font-size: 15px">[Pharmacy name and state]</span></span></li>
+<li style="display: flex; align-items: center; gap: 14px"><svg aria-hidden="true" width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#C3A0F2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M12 6v8a7 7 0 0 0 14 0V6M19 21v4a7 7 0 0 0 14 0v-3"></path><circle cx="33" cy="19" r="3"></circle></svg><span style="line-height: 1.3"><strong style="display: block; font-weight: 600; color: #ffffff">Licensed providers</strong><span style="font-size: 15px">In every state we serve</span></span></li>
+<li style="display: flex; align-items: center; gap: 14px"><svg aria-hidden="true" width="40" height="40" viewBox="0 0 40 40" fill="none" stroke="#C3A0F2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><rect x="9" y="18" width="22" height="16" rx="3"></rect><path d="M13 18v-4a7 7 0 0 1 14 0v4M20 24v4"></path></svg><span style="line-height: 1.3"><strong style="display: block; font-weight: 600; color: #ffffff">Private health information</strong><span style="font-size: 15px">[How you protect patient data]</span></span></li>
+</ul>
+<p style="margin: 20px 0 0; max-width: 1280px; font-size: 14px; line-height: 1.55; color: #CDBFE2">AbundRX connects patients with independent licensed providers and pharmacies. It does not practice medicine or prepare medication. Compounded medications are not FDA-approved. Prescriptions are issued only when a provider finds them medically appropriate. Not available in every state: [STATES SERVED]. In an emergency, call 911.</p>
+<p style="margin: 14px 0 0; font-size: 14px; color: #CDBFE2">© 2026 AbundRX</p>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#8449D1","options":["#8449D1","#1F1533","#12351D"]},"slideSeconds":{"editor":"range","default":6,"min":4,"max":12,"step":1,"unit":"s"},"showReviews":{"editor":"boolean","default":true},"showThird":{"editor":"boolean","default":false},"$preview":{"width":1440,"height":5040}}'>
+class Component extends DCLogic {
+constructor(props) { super(props); this.state = { tab: 'all', slide: 0, playing: true }; }
+componentDidMount() {
+this.mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+this.onMq = () => { this.setState({ playing: !this.mq.matches }); };
+this.mq.addEventListener('change', this.onMq);
+if (this.mq.matches) this.setState({ playing: false });
+this.arm();
+}
+componentWillUnmount() { clearInterval(this.timer); this.mq.removeEventListener('change', this.onMq); }
+arm() {
+clearInterval(this.timer);
+const secs = this.props.slideSeconds ?? 6;
+this.timer = setInterval(() => { if (this.state.playing && !document.hidden) this.setState((s) => ({ slide: 1 - s.slide })); }, secs * 1000);
+}
+componentDidUpdate(prev) { if (prev && prev.slideSeconds !== this.props.slideSeconds) this.arm(); }
+renderVals() {
+const t = this.state.tab, n = this.state.slide, p = this.state.playing;
+const tabs = [['all', 'All'], ['weight', 'Weight loss'], ['ed', 'Sexual health']].map(([id, label]) => ({
+label, on: t === id, bg: t === id ? '#1F1533' : '#ffffff', fg: t === id ? '#ffffff' : '#1F1533',
+pick: () => this.setState({ tab: id })
+}));
+const dots = [0, 1].map((i) => ({ label: 'Show photo ' + (i + 1), on: n === i, op: n === i ? 1 : 0.5,
+pick: () => { this.setState({ slide: i }); this.arm(); } }));
+return { accent: this.props.accent ?? '#8449D1', showThird: this.props.showThird ?? false, showReviews: this.props.showReviews ?? true, tabs, showWeight: t !== 'ed', showEd: t !== 'weight',
+slide: String(n), op1: n === 0 ? 1 : 0, op2: n === 1 ? 1 : 0, hide1: n === 1 ? 'true' : 'false', hide2: n === 0 ? 'true' : 'false',
+dots, playing: p, stopped: !p, toggleLabel: p ? 'Pause photos' : 'Play photos',
+toggle: () => { this.setState({ playing: !p }); this.arm(); } };
+}
+}
+</script>
+</body>
+</html>
